@@ -1,8 +1,13 @@
 Welcome to the 2020-11-17-online wiki!
 
-# Email templates
-## Helpers
-### CodeRefinery: Zoom information and HackMD for the workshop
+
+# Table of Contents  
+[Helpers](#Helpers)  
+[Learners](#Learners)  
+[All participants](#All-participants)
+
+# Helpers
+## CodeRefinery: Zoom information and HackMD for the workshop
 Dear {first_name},
 
 {event_title} starts tomorrow, and we hope that you are as excited as we are. We would like to kindly ask you to connect to the Zoom room below
@@ -44,8 +49,8 @@ You can view your registration details on this page:
 Best regards
 CodeRefinery team
 
-## Learners
-### CodeRefinery: Zoom information and HackMD for the workshop
+# Learners
+## CodeRefinery: Zoom information and HackMD for the workshop
 Dear {first_name},
 
 {event_title} starts tomorrow, and we hope that you are as excited as we are. We would like to kindly ask you to connect to the Zoom room below
@@ -87,8 +92,8 @@ You can view your registration details on this page:
 Best regards
 CodeRefinery team
 
-## All participants
-### CodeRefinery: Day-1 follow up
+#All participants
+## CodeRefinery: Day-1 follow up
 Dear all,
 
 Thank you to everyone who attended today! It was nice to see all the great questions. Also special thanks to all the helpers!
