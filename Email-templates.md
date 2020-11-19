@@ -92,7 +92,7 @@ You can view your registration details on this page:
 Best regards
 CodeRefinery team
 
-#All participants
+# All participants
 ## CodeRefinery: Day-1 follow up
 Dear all,
 
@@ -106,6 +106,74 @@ If you for any reason missed the session today; you are more than welcome to joi
 Tomorrow, we continue with git, and do branching, merging, conflict resolution, and history inspection. You'll start to see the power of a version control system, as we prepare for truly collaborative work on day 3.
 
 See you tomorrow, at the same time and place.
+
+Best regards
+CodeRefinery team
+
+## CodeRefinery: day 2 follow-up
+Dear all,
+
+Thank you for attending Day 2. Again, big thanks to all the active questions and answering in chat, HackMD, and all the breakout room sessions!
+ 
+It seems that many are interested in `git bisect`, which was an optional exercise today.
+Matús will demonstrate the exercise from 8:50 tomorrow, before the workshop starts. So if you are interested in watching it, please join in the same Zoom room by then. 
+
+Tomorrow, we start real collaboration with git, building on the branching, merging, and conflict resolution we did today. We will really see how git can be used as the centerpiece of a collaborative project: both for a single group, and the whole planet. Tomorrow, you will need a Github account, so check that part of the installation instructions if you haven't already.
+
+HackMD from today is archived at the usual place:
+https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback
+
+You can view your registration details on this page:
+{link}
+
+Best regards
+CodeRefinery team
+
+## CodeRefinery: day 3 follow-up and Zoom link for the next week
+Dear all,
+
+Now half of the workshop is over. Thank you for all the contributions and participations so far! Great works!
+
+**New Zoom room next week!**
+
+Next week (Days 4-6, 24th-26th Nov.) we will use the following Zoom room.
+
+(deleted)
+Meeting ID: (deleted), Passcode: (deleted)
+ 
+So please make sure that you will use the link (or ID+passcode) above next Tuesday (24th Nov.).
+
+
+**HackMD notes**
+
+HackMD from today is archived at the usual place:
+https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback
+
+If you have additional questions you get while reviewing lessons so far, it is fine to write questions in the same HackMD, under "Feedback/suggestions from last week" section. But please don't expect that you will get immediate answers. 
+
+
+**Do you follow CodeRefinery's twitter and Zulip chat?**
+
+It will be great if you could follow us on Twitter: https://twitter.com/coderefine
+We would like to use twitter more actively to broadcast announcements that could be too light to do so by emails.  
+
+Also, we are very actively using "Zulip chat"(https://coderefinery.zulipchat.com/). Zulip is a group chat platform like Slack. Most of the daily and active discussions happen there and many people are very responsive.
+Please take a look at this page(https://coderefinery.github.io/manuals/chat/) for how it works and join in the chat!
+
+
+**Research Software Hour**
+
+Do you want to know more about best practices about research software and scientific computing that typical textbooks may not tell you?
+
+CodeRefinery staff are running "Research Software Hour (https://researchsoftwarehour.github.io/)" on every Thursday 20:30-(approx.)21:30 CET. This is an online stream/show at https://www.twitch.tv/rshour about scientific computing and research software. It is designed to provide the skills typically picked up via informal networks: each week, we do some combination of exploring new tools, analysing and improving someone's research code, and discussion.
+Watchers can take part and contribute code to us which we analyse and discuss on stream. This is done in a similar manner to this workshop, via HackMD dedicated to this show. 
+
+Today's theme is "containers for science". All the streamed shows are archived and you can see the list in the Research Software Hour (https://researchsoftwarehour.github.io/) page.
+
+
+
+You can view your registration details on this page:
+{link}
 
 Best regards
 CodeRefinery team
