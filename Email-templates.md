@@ -49,6 +49,45 @@ You can view your registration details on this page:
 Best regards
 CodeRefinery team
 
+## CodeRefinery: information for helpers this week
+
+Dear helpers,
+
+Thank you again for helping out with the workshop! We restart again tomorrow at 9:00 CET. 
+
+We have updated the helper hackMD (https://hackmd.io/@coderefinery/2020-nov-helper) with information about exercises that will be done this week. 
+Sorry for the short notice, but I just want to bring your attention to the reproducible-research lesson tomorrow where the instructor will demonstrate how to launch a GitHub repository on http://mybinder.org/ in episode 4. The type-along exercise is [here](https://coderefinery.github.io/reproducible-research/04-workflow-management/#one-problem-solved-in-4-different-ways), and here I just want to give you a heads-up and let you know (in case learners ask) that if a binder session is idle for a long time it will stop working and users will have to re-create a new one. **A local installation of Snakemake will thus not be needed in this exercise** (this always causes problems on some laptops).
+
+The social coding lesson will not have any exercises in breakout rooms but will instead use polls in the main room.
+
+Links to exercises on Wednesday (Jupyter and Documentation) have been added to the helper document and we will update the information for Thursday ASAP.
+
+Looking forward to seeing you tomorrow!
+
+Best,
+Thor
+
+## CodeRefinery: Last day exercise
+Dear {first_name},
+
+Thank you for your huge contributions to the workshop so far! 
+
+Tomorrow is the last day of the workshop. Exercise plan is as follows:
+
+**Automated testing (by [instructor_name])**
+
+* [Pytest](https://coderefinery.github.io/testing/pytest/) (run the test using pytest, then break it and test again)
+* [Exercise a full-cycle collaborative workflow](https://coderefinery.github.io/testing/gh-actions/) (up to step 4, or as far as you get)
+
+**Modular coding (by [instructor_name])**
+
+* No group exercise.
+
+You will receive a separate email to all about today's follow-up shortly.
+
+Best regards
+CodeRefinery team
+
 # Learners
 ## CodeRefinery: Zoom information and HackMD for the workshop
 Dear {first_name},
@@ -174,6 +213,35 @@ Today's theme is "containers for science". All the streamed shows are archived a
 
 You can view your registration details on this page:
 {link}
+
+Best regards
+CodeRefinery team
+
+## CodeRefinery: day 5 tomorrow
+
+Dear all,
+
+Thank you for attending day 4! (if you made it) Tomorrow, we continue with documentation and Jupyter, which are very hands-on, and on Thursday we cover Automated testing and Modular code development.
+
+If you would like to re-watch any of the lessons that are covered in this workshop, you can find recordings from an earlier online workshop here: https://www.youtube.com/playlist?list=PLpLblYHCzJAAfke64bWU0mTPQE5kVZs_p 
+
+On the [CodeRefinery Youtube channel](https://www.youtube.com/channel/UC47aupE7HKGduAjXKt1Gwrg) you can also find recordings from the [Research Software Hour](https://researchsoftwarehour.github.io/) show, including episodes on topics we covered today like [containers (Docker)](https://www.youtube.com/watch?v=DYA-b6ca7jM), [conda and Anaconda](https://www.youtube.com/watch?v=ddCde5Nu2qo&t=1903s), [how to make your research more reproducible](https://www.youtube.com/watch?v=aqzSmQVsVFQ&t=189s) and [managing projects, data and knowledge](https://www.youtube.com/watch?v=zNnONfdPjrg). 
+
+The HackMD notes from today will be shortly archived in the usual place:
+https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback
+
+Best regards
+Thor
+
+## CodeRefinery: Day 5 follow-up
+
+Dear {first_name},
+
+Thank you for attending, very useful feedback and active discussion on Day 5. Tomorrow is the last day, and we will cover automated testing and modular code development. Everything we have studied leads up to here, and you will see how to put everything together with things you can do both for large and small projects. We really hope to see you today.
+
+The HackMD notes from today is under processing and will be shortly archived in the usual place:
+https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback
+
 
 Best regards
 CodeRefinery team
