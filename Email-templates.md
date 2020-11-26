@@ -245,3 +245,19 @@ https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback
 
 Best regards
 CodeRefinery team
+
+## CodeRefinery: Thank you all for your participation!
+
+Dear all,
+
+So now the long marathon of the CodeRefinery workshop is over. Congratulations for completing the workshop! 
+Hope that you all enjoyed the workshop and that you found the contents and exercises were useful. Now all the Q&As and feedback given in HackMD are archived at [the bottom of the workshop page](https://coderefinery.github.io/2020-11-17-online/#questions-answers-and-feedback). Thank you all again for the invaluable contributions! We will strive for even more improvement.
+
+Concluding remarks that Thor stated at the end of the workshop are found [here](https://github.com/coderefinery/workshop-outro/blob/master/README.md). If you missed the session today or needed to leave earlier today, please take a look at this page.
+To those who requested (or are planning to request) for certificate, please allow us to take a bit time to get back to you. 
+ 
+We are very much looking forward to seeing/chatting/working with you again in future.
+Wish you all happy winter!
+
+With many thanks, 
+CodeRefinery team
